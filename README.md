@@ -4,6 +4,8 @@ A Java 8 port of my Fruit Ninja web game, written for Professor Murphy's CMP 428
 Video Game Programming course. The game runs in Eclipse / standalone Java and
 plays with either a mouse or real hand tracking through the webcam.
 
+![An Arcade round in the Java version: sliced kiwis and a five times combo](docs/game.jpg)
+
 ## Architecture
 
 ```
